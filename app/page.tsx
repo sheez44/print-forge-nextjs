@@ -5,7 +5,7 @@ export default function Home() {
     <main className="container mx-auto px-4">
       <div className="flex flex-col md:grid md:grid-cols-2 gap-8 md:gap-13 items-center">
         <div>
-          <p className="title-label mb-4">
+          <p className="hidden md-block title-label mb-4">
             Your go-to platform for 3D printing files
           </p>
 
