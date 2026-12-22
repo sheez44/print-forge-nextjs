@@ -5,19 +5,27 @@
 }
 
 @theme inline {
-  --color-black: #000000;
-  --color-charcoal: #1e1e1e;
-
   --font-sans: var(--font-albert-sans);
   --font-heading: var(--font-montserrat-alternates);
 }
 
+@theme {
+  --color-black: #000000;
+  --color-charcoal: #1e1e1e;
+  --color-border-light: #dddddd;
+  --color-border-grey: #666666;
+}
+
 @utility title-label {
-  @apply font-semibold uppercase;
+  @apply font-semibold uppercase text-[0.875rem] md:text-[1.25rem];
 }
 
 @utility display-title {
-  @apply font-heading text-[56px] leading-[64px] font-bold;
+  @apply text-[2.5rem] md:text-[3.5rem] leading-[3.125rem] md:leading-[4rem] font-bold;
+}
+
+@utility body-large {
+  @apply text-[1.5rem] md:text-[1.75rem] leading-[4rem];
 }
 
 @layer components {
@@ -44,7 +52,7 @@
   }
 
   h1 {
-    @apply text-[40px] md:text-[56px] leading-[64px] font-bold;
+    @apply display-title;
   }
 
   h2 {
