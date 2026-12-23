@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 
+import Image from "next/image";
+
 import "./globals.css";
+
+import LogoDesktop from "@/public/printforge-logo.svg";
+import LogoMobile from "@/public/printforge-logo-icon.svg";
 
 import { Albert_Sans, Montserrat_Alternates } from "next/font/google";
 
@@ -27,7 +32,32 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${albertSans.variable} ${montserratAlternates.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <header className="container mx-auto flex justify-between h-15 lg:h-[87px] items-center px-5">
+          <Image
+            src={LogoDesktop.src}
+            width="215"
+            height="40"
+            alt="printforge desktop logo"
+            className="hidden lg:block"
+          />
+          <Image
+            src={LogoMobile.src}
+            width="32"
+            height="32"
+            alt="printforge desktop logo"
+            className="lg:hidden"
+          />
+          <nav className="">
+            <ul className="uppercase flex gap-10 font-semibold text-sm text-[#606060] tracking-wide">
+              <li>3D Models</li>
+              <li>About</li>
+            </ul>
+          </nav>
+        </header>
+
+        {children}
+      </body>
     </html>
   );
 }

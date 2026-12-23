@@ -1,5 +1,7 @@
 import Image from "next/image";
 
+import HeroImageSquare from "@/public/hero-image-square.png";
+
 export default function About() {
   return (
     <main>
@@ -7,10 +9,10 @@ export default function About() {
         <div className="flex flex-col md:grid md:grid-cols-2 gap-8 md:gap-13 items-center ">
           <div className="w-full lg:p-8">
             <Image
-              src="/hero-image-square.png"
+              src={HeroImageSquare.src}
               alt="3D printing models showcase"
-              width={729}
-              height={729}
+              width={HeroImageSquare.width}
+              height={HeroImageSquare.height}
               preload
               className="w-full h-auto"
             />
