@@ -7,7 +7,7 @@ export default async function Models() {
     <main className="container mx-auto px-5 py-10">
       <h1 className="mb-10 font-bold text-4xl">3D Models</h1>
 
-      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-10 items-stretch">
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-8 lg:gap-10 xl:gap-x-10 xl:gap-y-14 items-stretch">
         {models.map((model) => (
           <li
             key={model.id}
